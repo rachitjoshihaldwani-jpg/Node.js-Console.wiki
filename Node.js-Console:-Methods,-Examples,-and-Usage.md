@@ -2,8 +2,6 @@
 
 The [Node.js Console](https://www.tpointtech.com/nodejs-console) is a built-in feature used to display messages, debug applications, track execution time, and report errors. It provides methods similar to the browser's JavaScript console and is useful when developing and troubleshooting Node.js applications.
 
-For a detailed tutorial, visit [Node.js Console – TPointTech](https://www.tpointtech.com/nodejs-console).
-
 **What Is the Node.js Console?**
 
 Node.js provides a global console object that can be used without importing a separate module. It also provides the node:console module, which includes the Console class for creating custom logging instances.
@@ -107,4 +105,3 @@ Remember that console output timing can depend on the underlying streams and env
 
 The Node.js Console is a useful built-in tool for debugging, monitoring program execution, and inspecting data. Methods such as console.log(), console.error(), console.table(), and console.time() make everyday development tasks easier.
 
-To learn more about Node.js Console methods and examples, read the [complete tutorial on TPointTech](https://www.tpointtech.com/nodejs-console).
